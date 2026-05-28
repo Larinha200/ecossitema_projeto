@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Controle LED</title>
+</head>
+<body>
+
+  <button onclick="ligarLed()">Ligar LED</button>
+  <button onclick="desligarLed()">Desligar LED</button>
+
+  <script>
+
+    async function ligarLed() {
+
+      await fetch("http://localhost:8000/ligar", {
+        method: "POST"
+      });
+
+    }
+
+    async function desligarLed() {
+
+      await fetch("http://localhost:8000/desligar", {
+        method: "POST"
+      });
+
+    }
+
+  </script>
+
+</body>
+</html>
